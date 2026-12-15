@@ -16,6 +16,8 @@ jobs:
     steps:
       - uses: graycoreio/github-actions-magento2/supported-version@v9.5.0
         id: supported-version
+        with:
+          project: ecosystem
 
   check-extension:
     needs: compute_matrix
